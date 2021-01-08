@@ -4,3 +4,4 @@
 ### https://github.com/XWHQSJ/ebooks
 ### https://github.com/fenbf/AwesomePerfCpp
 ### https://github.com/binhnguyennus/awesome-scalability
+### https://github.com/bpftools/linux-observability-with-bpf
