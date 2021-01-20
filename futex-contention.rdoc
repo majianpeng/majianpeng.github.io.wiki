@@ -1,0 +1,29 @@
+## perf script futex-contention
+*###  perf script futex-contention -t 120265  > futex.log
+* msgr-worker-0[120265] lock 55c350eb0110 contended 873 times, 8363 avg ns
+* msgr-worker-0[120265] lock 55c3501436d8 contended 74 times, 906 avg ns
+* msgr-worker-0[120265] lock 55c350143e50 contended 788 times, 8632 avg ns
+* msgr-worker-0[120265] lock 55c350143790 contended 854 times, 4774 avg ns
+* msgr-worker-0[120265] lock 55c365960a10 contended 2594 times, 821 avg ns
+* msgr-worker-0[120265] lock 55c350eb07d0 contended 821 times, 5256 avg ns
+* msgr-worker-0[120265] lock 55c350eb0298 contended 53 times, 673 avg ns
+* msgr-worker-0[120265] lock 55c350113450 contended 2422 times, 757 avg ns
+* msgr-worker-0[120265] lock 55c365961210 contended 2573 times, 9832 avg ns
+
+问题是仅仅显示lock的address，我们不好逆向到哪一个lock或者cond等. 下面的方法可以找到部分信息
+### perf trace -e futex -t 120265 --call-graph fd
+*   0.021 ( 0.005 ms): futex(uaddr: 0x55c350eb0718, op: WAKE|PRIVATE_FLAG, val: 1)           = 0
+                                       __pthread_mutex_unlock_usercnt (/usr/lib64/libpthread-2.32.so)
+                                       OSD::ms_fast_dispatch (/mnt/ceph/build/bin/ceph-osd)
+                                       DispatchQueue::fast_dispatch (/mnt/ceph/build/bin/ceph-osd)
+                                       ProtocolV2::handle_message (/mnt/ceph/build/bin/ceph-osd)
+                                       ProtocolV2::run_continuation (/mnt/ceph/build/bin/ceph-osd)
+                                       AsyncConnection::process (/mnt/ceph/build/bin/ceph-osd)
+                                       EventCenter::process_events (/mnt/ceph/build/bin/ceph-osd)
+                                       std::_Function_handler<void (), NetworkStack::add_thread(unsigned int)::{lambda()#1}>::_M_invoke (/mnt/ceph/build/bin/ceph-osd)
+                                       execute_native_thread_routine (/usr/lib64/libstdc++.so.6.0.28)
+                                       [0] ([unknown])
+                                       std::thread::_State_impl<std::thread::_Invoker<std::tuple<std::function<void ()> > > >::~_State_impl (/mnt/ceph/build/bin/ceph-osd)
+                                       [0] ([unknown])
+* 0.037 ( 0.006 ms): futex(uaddr: 0x55c350143728, op: WAKE|PRIVATE_FLAG, val: 2147483647)  = 2
+                                       pthread_cond_broadcast@@GLIBC_2.3.2 (/usr/lib64/libpthread-2.32.so)
