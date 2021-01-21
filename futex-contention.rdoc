@@ -27,3 +27,6 @@
                                        [0] ([unknown])
 * 0.037 ( 0.006 ms): futex(uaddr: 0x55c350143728, op: WAKE|PRIVATE_FLAG, val: 2147483647)  = 2
                                        pthread_cond_broadcast@@GLIBC_2.3.2 (/usr/lib64/libpthread-2.32.so)
+
+=== 添加mutex的信息事先打印
+* std::mutex 的地址就是futex中的第一个uaddr
