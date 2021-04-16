@@ -7,3 +7,7 @@
 ### https://github.com/bpftools/linux-observability-with-bpf
 ### https://github.com/donnemartin/system-design-primer
 ### https://github.com/donnemartin/coding-interview-university
+
+* database
+https://github.com/rxin/db-readings
+http://www.cs.cmu.edu/~pavlo/courses/fall2013/reading-list.html
