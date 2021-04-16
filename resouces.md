@@ -9,5 +9,5 @@
 ### https://github.com/donnemartin/coding-interview-university
 
 * database
-https://github.com/rxin/db-readings
-http://www.cs.cmu.edu/~pavlo/courses/fall2013/reading-list.html
+### https://github.com/rxin/db-readings
+### http://www.cs.cmu.edu/~pavlo/courses/fall2013/reading-list.html
