@@ -11,3 +11,6 @@
 * database
 ### https://github.com/rxin/db-readings
 ### http://www.cs.cmu.edu/~pavlo/courses/fall2013/reading-list.html
+* distribute
+### https://www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/
+### https://www.zhihu.com/question/30026369### 
