@@ -29,6 +29,7 @@
 `*_type_num;};`
 `# 205 "librbd/cache/pwl/Types.h"`
 
+* But we can use "c++ -E -P" to get the same result of clang++.
 
 ### Summary:
     format of output of Clang is better and make more readable.
