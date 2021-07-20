@@ -41,4 +41,5 @@ The destructor  will be called until the last one. Due to too many stacks cause 
 ### w/ gdb:
 `(gdb) down`
 `#27799 0x00000000004027f5 in std::allocator_traits<std::allocator<A> >::destroy<A> (__a=..., __p=0x4fb2a0) at /usr/include/c++/11/bits/alloc_traits.h:531`
+
 总共有２７７９９　stack　frame．
