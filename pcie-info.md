@@ -17,6 +17,10 @@ b1:00.0 Ethernet controller: Intel Corporation Ethernet Controller E810-C for QS
 b1:00.1 Ethernet controller: Intel Corporation Ethernet Controller E810-C for QSFP (rev 02)  
 这两个设备是在PCIE Brige 后面。但是给出了global　namespace: bus是b1.   
 _不知道为什么给出b２_
+## brige
+* \-02.0-[b1-b2
+* -02.0-[65]
+类似于这在说明这个设备是brige。后面是分配在这个brige的全局的bus信息：有的分配一个bus，有的分配两个。不知道什么原因？
 ## 设备的带宽，已经目前连接的带宽
 ### LnkCap2: Supported Link Speeds: 2.5-16GT/s
    设备支持的PCIE1-4.
