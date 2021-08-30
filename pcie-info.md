@@ -1,10 +1,11 @@
 # deidecode -type 9
 # `domain:bus:device.func`
-   ## domain:domains are numbered from 0 to ffff
-   ## bus: 0 to ff
-   ## device: 0 to 1f
-   ## functiin: 0 to 7
+   * domain:domains are numbered from 0 to ffff
+   * bus: 0 to ff
+   * device: 0 to 1f
+   * functiin: 0 to 7
 # lspci
+## -PP : Identify PCI devices by path through each bridge, showing the bus number as well as the device number.
 ## 设备的带宽，已经目前连接的带宽
 ### LnkCap2: Supported Link Speeds: 2.5-16GT/s
    设备支持的PCIE1-4.
