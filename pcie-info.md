@@ -6,6 +6,17 @@
    * functiin: 0 to 7
 # lspci
 ## -PP : Identify PCI devices by path through each bridge, showing the bus number as well as the device number.
+## -tvDPP 
++-[0000:b0]-+-00.0  Intel Corporation Device 09a2  
+ |           +-00.1  Intel Corporation Device 09a4  
+ |           +-00.2  Intel Corporation Device 09a3  
+ |           +-00.4  Intel Corporation Device 0998  
+ |           \-02.0-[b1-b2]--+-00.0  Intel Corporation Ethernet Controller E810-C for QSFP  
+|                           \-00.1  Intel Corporation Ethernet Controller E810-C for QSFP  
+b1:00.0 Ethernet controller: Intel Corporation Ethernet Controller E810-C for QSFP (rev 02)  
+b1:00.1 Ethernet controller: Intel Corporation Ethernet Controller E810-C for QSFP (rev 02)  
+这两个设备是在PCIE Brige 后面。但是给出了global　namespace: bus是b1.   
+_不知道为什么给出b２_
 ## 设备的带宽，已经目前连接的带宽
 ### LnkCap2: Supported Link Speeds: 2.5-16GT/s
    设备支持的PCIE1-4.
