@@ -13,7 +13,7 @@
 ### case 3
   LnkCap: Port #13, Speed 16GT/s, Width x16, ASPM not supported  
   LnkSta: Speed 8GT/s (downgraded), Width x4 (downgraded)
-  
+# 如何看双scoket　CPU 的PCIE的组织结构
   
 
 
