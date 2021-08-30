@@ -1,4 +1,6 @@
 # deidecode -type 9
+# <domain>]:]<bus>]:][<device>][.[<func>]
+
 # lspci
 ## 设备的带宽，已经目前连接的带宽
 ### LnkCap2: Supported Link Speeds: 2.5-16GT/s
