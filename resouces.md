@@ -21,5 +21,5 @@
 # import　blog
 https://nan01ab.github.io/  
 https://github.com/donnemartin/system-design-primer/blob/master/README-zh-Hans.md   
-https://iswade.github.io/02_distributed_system_papers/　　
+https://iswade.github.io/02_distributed_system_papers/   
 https://github.com/Vonng/ddia　【设计数据密集型应用-DDIA中文翻译　Designing Data-Intensive Application】
