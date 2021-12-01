@@ -1,4 +1,4 @@
-vifm
-tig
-tmux
-vim
+# vifm
+# tig
+# tmux
+# vim
