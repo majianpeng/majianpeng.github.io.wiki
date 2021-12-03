@@ -1,4 +1,0 @@
-# vifm
-# tig
-# tmux
-# vim
