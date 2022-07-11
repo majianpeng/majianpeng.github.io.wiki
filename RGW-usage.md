@@ -16,3 +16,7 @@
       password  : testing
 
    start rgw on http://localhost:8000
+
+
+# How to enable compression on RGW?
+https://toutiao.io/posts/m1qel1/preview
