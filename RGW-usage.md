@@ -20,3 +20,6 @@
 
 # How to enable compression on RGW?
 https://toutiao.io/posts/m1qel1/preview
+
+# workload
+![image](https://user-images.githubusercontent.com/1230551/178198230-5e367805-6f78-4535-aacd-78a9ccaa2f3d.png)
